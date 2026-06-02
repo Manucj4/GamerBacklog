@@ -1,5 +1,7 @@
 # Gamer Backlog — Frontend
 
+**Autor:** Manuel Cerezuela Jiménez
+
 SPA en Nuxt 4 con estética retro-pixel para gestionar y priorizar tu backlog de videojuegos.
 
 ## Stack

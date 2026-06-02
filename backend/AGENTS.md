@@ -1,5 +1,7 @@
 # AGENTS.md
 
+**Autor:** Manuel Cerezuela Jiménez
+
 ## Proyecto
 Gamer Backlog API — backend para gestionar y priorizar videojuegos con autenticación JWT.
 Frontend Vue 3 en `../frontend/` — ver `../frontend/AGENTS.md`.

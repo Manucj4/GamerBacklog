@@ -1,5 +1,7 @@
 # AGENTS.md — Frontend
 
+**Autor:** Manuel Cerezuela Jiménez
+
 ## Proyecto
 Gamer Backlog — app Nuxt 4 SPA con estética retro-pixel para gestionar y priorizar videojuegos.
 Backend en `../backend/` — ver `../backend/AGENTS.md`.

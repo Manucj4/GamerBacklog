@@ -1,5 +1,7 @@
 # 🎮 GamerBacklog
 
+**Autor:** Manuel Cerezuela Jiménez
+
 **Gestiona y prioriza tu backlog de videojuegos** — aplicación full-stack con estética retro-pixel, autenticación JWT, CRUD completo de juegos, y algoritmo de prioridad inteligente.
 
 ## Stack

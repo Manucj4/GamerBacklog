@@ -1,5 +1,7 @@
 # Gamer Backlog API
 
+**Autor:** Manuel Cerezuela Jiménez
+
 API REST para gestionar y priorizar tu backlog de videojuegos con autenticación JWT.
 
 ## Stack
